@@ -1,0 +1,29 @@
+{
+    "Voices": [
+        {
+            "Name": "cuphead",
+            "Type": "python",
+            "DisplayName": "Cuphead",
+            "Description": "Голос персонажа Cuphead",
+            "ModelPath": "Voices/cuphead.pth",
+            "Settings": {
+                "Rate": 0,
+                "Volume": 100
+            }
+        },
+        {
+            "Name": "grim",
+            "Type": "python",
+            "DisplayName": "Grim",
+            "Description": "Голос персонажа Grim",
+            "ModelPath": "Voices/grim.pth",
+            "Settings": {
+                "Rate": 0,
+                "Volume": 100
+            }
+        }
+    ],
+    "PythonScript": "python",
+    "SampleRate": 48000,
+    "UseCuda": false
+}

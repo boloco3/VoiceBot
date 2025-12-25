@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\malie\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\voicemessagebroadcastbot\\voicemessagebroadcastbot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\malie\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\voicemessagebroadcastbot\\voicemessagebroadcastbot\\services\\simpleaudioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\services\\simpleaudioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\malie\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\voicemessagebroadcastbot\\voicemessagebroadcastbot\\commands\\basiccommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\commands\\basiccommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\malie\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\voicemessagebroadcastbot\\voicemessagebroadcastbot\\services\\localspeechservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\services\\localspeechservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\malie\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\voicemessagebroadcastbot\\voicemessagebroadcastbot\\voicemessagebroadcastbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\voicemessagebroadcastbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\malie\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\voicemessagebroadcastbot\\voicemessagebroadcastbot\\services\\privatemessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\services\\privatemessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\malie\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\voicemessagebroadcastbot\\voicemessagebroadcastbot\\services\\audioqueueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\services\\audioqueueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\malie\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\voicemessagebroadcastbot\\voicemessagebroadcastbot\\models\\audioqueueitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\models\\audioqueueitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\malie\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\voicemessagebroadcastbot\\voicemessagebroadcastbot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\.nuget\\packages\\opusdotnet\\1.0.3\\build\\OpusDotNet.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LocalSpeechService.cs",
+              "DocumentMoniker": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Services\\LocalSpeechService.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Services\\LocalSpeechService.cs",
+              "ToolTip": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Services\\LocalSpeechService.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Services\\LocalSpeechService.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAkwKQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:39:57.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SimpleAudioService.cs",
+              "DocumentMoniker": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Services\\SimpleAudioService.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Services\\SimpleAudioService.cs",
+              "ToolTip": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Services\\SimpleAudioService.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Services\\SimpleAudioService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAADwvz8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:44:34.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VoiceMessageBroadcastBot.csproj",
+              "DocumentMoniker": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj",
+              "ToolTip": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T11:11:48.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrivateMessageService.cs",
+              "DocumentMoniker": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Services\\PrivateMessageService.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Services\\PrivateMessageService.cs",
+              "ToolTip": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Services\\PrivateMessageService.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Services\\PrivateMessageService.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAkwPYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:48:27.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BasicCommands.cs",
+              "DocumentMoniker": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Commands\\BasicCommands.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Commands\\BasicCommands.cs",
+              "ToolTip": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Commands\\BasicCommands.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Commands\\BasicCommands.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAkwI4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T05:06:41.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\appsettings.json",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\appsettings.json",
+              "ToolTip": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\appsettings.json",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T04:55:03.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Program.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Program.cs",
+              "ToolTip": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Program.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Program.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAADgv9IAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T04:32:21.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AudioQueueService.cs",
+              "DocumentMoniker": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Services\\AudioQueueService.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Services\\AudioQueueService.cs",
+              "ToolTip": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Services\\AudioQueueService.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Services\\AudioQueueService.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAkwHsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:05:33.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AudioQueueItem.cs",
+              "DocumentMoniker": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Models\\AudioQueueItem.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Models\\AudioQueueItem.cs",
+              "ToolTip": "C:\\Users\\malie\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot\\Models\\AudioQueueItem.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Models\\AudioQueueItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:04:47.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OpusDotNet.targets",
+              "DocumentMoniker": "C:\\Users\\Administrator\\.nuget\\packages\\opusdotnet\\1.0.3\\build\\OpusDotNet.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Administrator\\.nuget\\packages\\opusdotnet\\1.0.3\\build\\OpusDotNet.targets",
+              "ToolTip": "C:\\Users\\Administrator\\.nuget\\packages\\opusdotnet\\1.0.3\\build\\OpusDotNet.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Administrator\\.nuget\\packages\\opusdotnet\\1.0.3\\build\\OpusDotNet.targets",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-17T07:26:40.299Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

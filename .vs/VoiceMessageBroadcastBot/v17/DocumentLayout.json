@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\commands\\basiccommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\commands\\basiccommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\voicemessagebroadcastbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\voicemessagebroadcastbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\services\\simpleaudioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\services\\simpleaudioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\services\\localspeechservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\services\\localspeechservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\services\\privatemessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\services\\privatemessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\tts\\inference.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\tts\\inference.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\models\\audioqueueitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\models\\audioqueueitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\voices\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\voices\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\tts\\requirements.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\tts\\requirements.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|c:\\users\\student\\onedrive\\desktop\\cod\\voicemessagebroadcastbot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CDDD6CD8-7880-453D-9E7A-192600B3E794}|VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj|solutionrelative:voicemessagebroadcastbot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SimpleAudioService.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Services\\SimpleAudioService.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Services\\SimpleAudioService.cs",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Services\\SimpleAudioService.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Services\\SimpleAudioService.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAqwGMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T04:54:16.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Program.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Program.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Program.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAWwDAAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T20:01:54.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VoiceMessageBroadcastBot.csproj",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\VoiceMessageBroadcastBot.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-19T19:44:58.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "inference.py",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\TTS\\inference.py",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\TTS\\inference.py",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\TTS\\inference.py",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\TTS\\inference.py",
+              "ViewState": "AgIAACEAAAAAAAAAAIBJwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-12-24T05:53:15.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BasicCommands.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Commands\\BasicCommands.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Commands\\BasicCommands.cs",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Commands\\BasicCommands.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Commands\\BasicCommands.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAFYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T04:55:37.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LocalSpeechService.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Services\\LocalSpeechService.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Services\\LocalSpeechService.cs",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Services\\LocalSpeechService.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Services\\LocalSpeechService.cs",
+              "ViewState": "AgIAABwBAAAAAAAAAAAcwFcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T20:17:15.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrivateMessageService.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Services\\PrivateMessageService.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Services\\PrivateMessageService.cs",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Services\\PrivateMessageService.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Services\\PrivateMessageService.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAgwLsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T05:04:50.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AudioQueueItem.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Models\\AudioQueueItem.cs",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Models\\AudioQueueItem.cs",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Models\\AudioQueueItem.cs",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Models\\AudioQueueItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T04:58:48.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "requirements.txt",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\TTS\\requirements.txt",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\TTS\\requirements.txt",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\TTS\\requirements.txt",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\TTS\\requirements.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-20T17:49:45.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\appsettings.json",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\appsettings.json",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\appsettings.json",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T06:04:46.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "config.json",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Voices\\config.json",
+              "RelativeDocumentMoniker": "VoiceMessageBroadcastBot\\Voices\\config.json",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\Desktop\\cod\\VoiceMessageBroadcastBot\\Voices\\config.json",
+              "RelativeToolTip": "VoiceMessageBroadcastBot\\Voices\\config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-20T17:34:02.285Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
